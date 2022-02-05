@@ -6,6 +6,7 @@
 | id  | integer  | primary key, unique, not null |
 | username  | string(30) | not null, unique |
 | email  | string(256)  | not null, unique |
+| imageUrl  | string  | |
 | hashedPassword  | string | not null |
 | created_at  | datetime | not null |
 | updated_at  | datetime | not null |
@@ -15,8 +16,8 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
 | title  | string(30) | not null |
-|description  | string(256)  | |
-| url  | string | not null |
+| description  | string(256)  | |
+| imageUrl  | string | not null |
 | albumId  | integer | foreign key |
 | userId  | integer | foreign key, not null |
 | created_at  | datetime | not null |
