@@ -16,7 +16,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
 | title  | string(30) | not null |
-| description  | string(256)  | |
+| description  | string(300)  | |
 | imageUrl  | string | not null |
 | albumId  | integer | foreign key |
 | userId  | integer | foreign key, not null |
@@ -30,7 +30,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
 | title  | string(30) | not null |
-|description  | string(256)  | |
+|description  | string(300)  | |
 | userId  | integer | foreign key, not null |
 | created_at  | datetime | not null |
 | updated_at  | datetime | not null |
