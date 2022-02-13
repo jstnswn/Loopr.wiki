@@ -27,7 +27,7 @@ GET /
 
 Route accessible for only logged-in users. 
 
-## /dashboard/photostream
+### /dashboard/photostream
 
 ```
 GET /dashboard/photostream
@@ -42,7 +42,7 @@ Users can view, post, edit, and delete their own images from this route.
 * PATCH /api/images/:imageId
 * DELETE /api/images/:imageId
 
-## /dashboard/albums
+### /dashboard/albums
 
 ```
 GET /dashboard/albums
@@ -56,7 +56,7 @@ Users can view, post, edit, and delete their own albums from this route.
 * PATCH /api/albums/:albumId
 * DELETE /api/albums/:albumId
 
-## /dashboard/favorites
+### /dashboard/favorites
 
 ```
 GET /dashboard/albums
