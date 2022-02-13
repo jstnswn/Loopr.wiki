@@ -36,7 +36,7 @@
 | updated_at  | datetime | not null |
 * `userId` references `Users` table
 
-## `ImageComments`
+## `ImageFavorites`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
