@@ -12,3 +12,9 @@
   * POST /api/albums/users/current
   * PATCH /api/albums/:albumId
   * DELETE /api/albums/:albumId
+
+#Favorites
+* A logged in user can dynamically favorites and unfavorite images.
+  * GET /api/favorites/images/users/current
+  * POST /api/favorites/images/users/current
+  * DELETE /api/favorites/images/users/current
